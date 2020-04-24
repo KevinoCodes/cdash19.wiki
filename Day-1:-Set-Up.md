@@ -1,1 +1,1 @@
-Today was the first day of the creation of our dashboard, so in order to properly start, we created a GitHub organization (called Han Bard), and created our repository.
+Today was the first day of the creation of our dashboard, so in order to properly start, we created a GitHub organization (called cdash19), and created our repository.
