@@ -1,0 +1,1 @@
+Today, we decided to get the basic foundation down, including some HTML and CSS, so that later we can focus on our map. This includes a navbar, set up of our pages, and other necessary text. 
