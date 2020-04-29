@@ -1,1 +1,1 @@
-Our code got really out of hand, so we decided to restart in a more simplistic way. We also made a colour palette to streamline our design. ![](https://ibb.co/crz1TCv)
+Our code got really out of hand, so we decided to restart in a more simplistic way. We also made a colour palette to streamline our design.
