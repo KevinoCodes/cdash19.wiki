@@ -1,0 +1,1 @@
+We began to code the map. We had some difficulties on making the red circles show up to be the right sizes
