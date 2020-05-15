@@ -16,4 +16,6 @@ In order to demonstrate our coding knowledge, instead of hard coding a graph, we
 
 While this is the least important step of the 3, it is still important to make our site feel complete. This includes the about and details page, however, if we find a better use for these pages, we will implement those instead.
 
-All in all, moving forward, we will try and collaborate in similar amounts in terms of the coding and the development of the wikis, so that we each learn new coding skills, and we are both confident that we contributed in equal amounts. 
+All in all, moving forward, we will try and collaborate in similar amounts in terms of the coding and the development of the wikis, so that we each learn new coding skills, and we are both confident that we contributed in equal amounts.
+
+The next important step is to at least make out app look like a dashboard.
