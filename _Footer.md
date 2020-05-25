@@ -1,0 +1,1 @@
+Kevin will be doing 30% of the code, as well as the wiki. Bard will be doing 70% of the code, and 2 wikis.
