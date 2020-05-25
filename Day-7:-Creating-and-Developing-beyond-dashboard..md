@@ -16,4 +16,7 @@ Note that these additions are going to be separate and extra to compliment our d
 
 On the Last Page, Titled News, we will have up to date timelines for past events that happened during covid 19, this is to illustrate to the user that our data matters not just on an analytical scale / metric, but also in text. Multiple ways of representation help intrigue and interest multiple types of users. Kevin will be doing these 2 pages.
 
+https://www.who.int/news-room/detail/27-04-2020-who-timeline---covid-19
+
+This (above) is the timeline i will be using for my site.
 
