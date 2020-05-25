@@ -1,0 +1,1 @@
+![](https://ardalis.com/wp-content/uploads/2018/10/github-issue-images.png)
