@@ -2,7 +2,7 @@ We began to code the map. We had some difficulties in making the red circles sho
 
 1. Create Buttons for Different Maps
 
-What we mean by this is to have different buttons display different maps that show different stats. For example, a  button that displays the map for recovered cases, a button that displays the map for deaths, and a button that displays the map for confirmed cases. This will be reinforced by the UI, for example, the button for the recovered cases, as well as the circles on the map that represent recovered cases will be green. This will hopefully drastically improve the UI. 
+What we mean by this is to have different buttons display different maps that show different stats. For example, a  button that displays the map for recovered cases, a button that displays the map for deaths, and a button that displays the map for confirmed cases. This will be reinforced by the UI, for example, the button for the recovered cases, as well as the circles on the map that represent recovered cases will be green. This will hopefully drastically improve the UI.
 
 2. Map initial orientation
 
