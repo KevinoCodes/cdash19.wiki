@@ -10,7 +10,7 @@ Info on where we got the data from
 
 Cool websites, and such news sources a user might want to see.
 
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi0.wp.com%2Fmedia.globalnews.ca%2Fvideostatic%2Fnews%2Foqyf5l8tdz-ekhb1v5pi3%2Fvlcsnap-error118.png%3Fh%3D360%26w%3D540%26crop%3D1%26quality%3D70%26strip%3Dall&imgrefurl=https%3A%2F%2Fglobalnews.ca%2Fnews%2F6972698%2Fcoronavirus-britain-vaccine-trials%2F&tbnid=Wb2Ebnv2-OFfxM&vet=12ahUKEwjStu_9783pAhVHA50JHVfBDVIQMygZegQIARAi..i&docid=YRjfjOjQMkZlAM&w=540&h=360&itg=1&q=covid%2019%20news&ved=2ahUKEwjStu_9783pAhVHA50JHVfBDVIQMygZegQIARAi)
+https://www.google.com/imgres?imgurl=https%3A%2F%2Fi0.wp.com%2Fmedia.globalnews.ca%2Fvideostatic%2Fnews%2Foqyf5l8tdz-ekhb1v5pi3%2Fvlcsnap-error118.png%3Fh%3D360%26w%3D540%26crop%3D1%26quality%3D70%26strip%3Dall&imgrefurl=https%3A%2F%2Fglobalnews.ca%2Fnews%2F6972698%2Fcoronavirus-britain-vaccine-trials%2F&tbnid=Wb2Ebnv2-OFfxM&vet=12ahUKEwjStu_9783pAhVHA50JHVfBDVIQMygZegQIARAi..i&docid=YRjfjOjQMkZlAM&w=540&h=360&itg=1&q=covid%2019%20news&ved=2ahUKEwjStu_9783pAhVHA50JHVfBDVIQMygZegQIARAi
 
 Note that these additions are going to be separate and extra to compliment our dashboard.
 
